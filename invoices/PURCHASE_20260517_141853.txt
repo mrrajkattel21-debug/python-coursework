@@ -1,0 +1,9 @@
+Supplier: raj
+NEW MEDICINE ADDED
+Name      : rdxQUIGVCGUHK
+Brand     : MENCJDBEF K
+Qty Added : 3 tablets
+Rate/Tab  : 5553.0
+Rate/Strip: 33.0
+Tabs/Strip: 3
+Total Paid: 16659.0

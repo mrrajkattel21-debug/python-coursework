@@ -1,0 +1,7 @@
+Paracetamol 500mg, Lomus,1246,5.0,45.0,10
+Cetirizine 10mg, Quest,758,4.0,35.0,12
+Amoxicillin 500mg, Nepal Remedies,477,12.0,110.0,15
+Pantoprazole 40mg, Deurali-Janta,611,7.0,60.0,8
+ORS Sachet, Time Pharma,300,20.0,180.0,12
+paracetamel,raj,3455,345.0,345.0,345
+rdxQUIGVCGUHK,MENCJDBEF K,3,5553.0,33.0,3

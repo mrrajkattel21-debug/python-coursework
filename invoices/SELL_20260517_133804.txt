@@ -1,0 +1,4 @@
+Customer  : raj kateel
+Medicine  : Cetirizine 10mg ( Quest)
+Sold      : 4 tablets
+Total Earned: 16.0
